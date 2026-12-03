@@ -13,6 +13,8 @@
         android:layout_width="wrap_content"
         android:layout_height="match_parent"
         android:adjustViewBounds="true"
+        android:background="@drawable/widget_bg"
+        android:clipToOutline="true"
         android:maxWidth="400dp"
         android:contentDescription="@string/album_art"
         android:scaleType="fitCenter"
@@ -30,8 +32,9 @@
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:gravity="center_vertical"
-            android:orientation="vertical">
+            android:gravity="top"
+            android:orientation="vertical"
+            android:paddingTop="2dp">
 
             <TextView
                 android:id="@+id/title"
