@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.mywidgets.spotifywidget'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.mywidgets.spotifywidget'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    // A fixed key so future builds install as updates over the old one.
+    signingConfigs {
+        widget {
+            storeFile file('widget.keystore')
+            storePassword 'widgetpass'
+            keyAlias 'widget'
+            keyPassword 'widgetpass'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.widget
+        }
+        debug {
+            signingConfig signingConfigs.widget
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

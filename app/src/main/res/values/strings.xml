@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spotify Widget</string>
+    <string name="widget_name">Spotify player</string>
+    <string name="widget_description">Album art with back, play/pause and next</string>
+    <string name="album_art">Album art</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="nothing_playing">Nothing playing</string>
+    <string name="tap_play">Tap play to resume Spotify</string>
+    <string name="setup_title">Tap to set up</string>
+    <string name="setup_subtitle">Needs notification access</string>
+    <string name="status_ok">✓ Notification access is on. You\'re all set.</string>
+    <string name="status_needed">Notification access is off. Grant it below so the widget can see and control Spotify.</string>
+    <string name="grant">Grant notification access</string>
+    <string name="grant_again">Notification access settings</string>
+    <string name="open_app_info">Open App info (for restricted settings)</string>
+    <string name="instructions">1. Tap \"Grant notification access\" and switch on Spotify Widget.\n\nIf the switch is greyed out with a \"Restricted setting\" message: tap \"Open App info\" below, tap the ⋮ menu at the top right, choose \"Allow restricted settings\", confirm, then try step 1 again.\n\n2. Go to your home screen, long-press an empty spot, tap Widgets, find Spotify Widget and drag the \"Spotify player\" widget onto your screen. You can resize it by long-pressing it.\n\nTap the album art to open Spotify. If nothing is playing, the play button resumes whatever you last listened to.</string>
+</resources>
